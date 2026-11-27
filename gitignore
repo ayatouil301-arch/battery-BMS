@@ -1,0 +1,16 @@
+# Environnement virtuel et cache Python
+.venv/
+__pycache__/
+*.pyc
+
+# Données régénérables (voir README)
+dataset_bms.csv
+dataset_features.csv
+exemple_decharge.csv
+train.csv
+val.csv
+test.csv
+
+# Éditeur
+.vscode/
+.ipynb_checkpoints/
