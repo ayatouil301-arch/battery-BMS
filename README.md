@@ -145,4 +145,4 @@ print(bms.df_alertes())
 
 ## Auteur
 
-Votre nom, projet personnel de génie électrique et IA.
+Touil aya, projet personnel de génie électrique et IA.
